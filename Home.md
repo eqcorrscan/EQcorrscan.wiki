@@ -1,3 +1,5 @@
+![EQcorrscan logo](https://github.com/calum-chamberlain/EQcorrscan/blob/master/doc/_build/latex/EQcorrscan_logo.jpg)
+
 Welcome to the EQcorrscan package, this page serves as a brief intoduction to the main aims of the package, while full function documentation can be doing in the **doc** directory in both html and pdf format.  I will attempt to update the documentation as I make major changes.
 
 **INTRODUCTION TO THE EQCORRSCAN PACKAGE**
