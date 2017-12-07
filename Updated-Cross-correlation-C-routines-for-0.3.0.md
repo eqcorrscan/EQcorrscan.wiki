@@ -1,4 +1,4 @@
-# NeSI EQcorrscan project summary
+# NeSI EQcorrscan project summary - implemented by Chris Scott
 
 ## Introduction
 
