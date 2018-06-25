@@ -15,6 +15,7 @@ The list of things to do before a release is as follows:
 - [ ] Merge develop into master;
 - [ ] Release a release candidate on github;
 - [ ] Test release candidate on conda-forge: see [pr 4](https://github.com/conda-forge/eqcorrscan-feedstock/pull/4);
+
 If release candidate works on conda-forge then:
 - [ ] Generate full release on github;
 - [ ] Get DOI of new version from zenodo and update master README.md
